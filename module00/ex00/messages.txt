@@ -1,0 +1,24 @@
+﻿MESSAGE 2
+- Tool used: ChatGPT
+- Original prompt: write me an email for my boss
+- Result: ChatGPT asked me what I needed the email to be about before writing anything. It requested additional context to understand the purpose of the email.
+- Improved prompt: I'm a project manager at Lumio, a 40-person company that makes lamps and light fittings
+the email is for Marek, my manager, I want to ask how Lumio's move to Magrathea will work (exact date and time, what everyone has to prepare, what is covered…)
+- Result: ChatGPT generated a professional and well-structured email addressing the relocation arrangements and covering the requested questions.
+- What made the difference: Providing ChatGPT with enough background information for it to understand the task and what was required
+
+MESSAGE 2
+- Tool used: ChatGPT
+- Original prompt: dinner idea
+- Result: It generated a recipe for creamy garlic chicken with rice
+- Improved prompt: I need a dinner idea that is for a household of 4, including 2 children, quick to make between two moving boxes
+- Result: It generated a recipe for one-pan chicken and vegetable rice dish that is easy to make in 10 minutes
+- What made the difference: Providing ChatGPT with information about my needs instead of requesting a general dinner idea
+
+MESSAGE 3
+- Tool used: ChatGPT
+- Original prompt: explain pensions
+- Result: It explained it simply; how does a pension work, its types, its importance, and how does it work in Jordan
+- Improved prompt: explain them simply to your 9-year-old, who is asking you why their grandmother doesn't work anymore.
+- Result: It explained it as a short story about how the pension is similar to a giant piggy bank for the future
+- What made the difference: Specifying the target audience 

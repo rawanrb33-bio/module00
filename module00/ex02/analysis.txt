@@ -1,0 +1,81 @@
+1. NOTICE PERIOD IN THE LEASE
+
+- Lease clause: Article 6.1.
+- Required notice period: THREE (3) MONTHS.
+- Notice must be given by recorded delivery with acknowledgement
+  of receipt, by bailiff's notice, or by hand delivery against
+  a signed receipt.
+
+
+2. REDUCED NOTICE PERIOD
+
+- Possible: YES.
+
+- Reason(s):
+  The rented flat is located in Light City (Ursa Minor Beta),
+  which is officially listed as a high-demand rental area
+  in the Appendix to the Housing Code.
+
+- Article(s) of the Housing Code:
+
+  Article L-213(1°) — Reduced notice:
+
+  "The notice period is reduced to one month in the following cases:
+
+  1° the home is located in a high-demand rental area, as listed
+     in the appendix to this title;"
+
+  The Appendix explicitly lists Light City (Ursa Minor Beta).
+
+  Article L-213 also requires the tenant to state the reason
+  in the notice letter and provide proof when sending it.
+
+  Article L-210 makes these protections mandatory, meaning
+  the lease cannot override your right to reduced notice.
+
+
+3. EARLIEST DEPARTURE
+
+- Letter sent: 20 August 7412
+- Estimated receipt by the landlord: in 2 days
+  (22 August 7412, assuming two-day postal delivery).
+- Earliest possible departure: 22 September 7412.
+- Compatible with the move in 5 weeks: YES.
+- Explanation:
+
+  Under Article L-214, the notice period begins on the day
+  the landlord receives the letter, not the day it is sent.
+
+  Assuming receipt on 22 August 7412, the one-month notice
+  period ends on 22 September 7412.
+
+  Five weeks after 20 August 7412 is 24 September 7412.
+
+  Therefore, the planned move is compatible with the reduced
+  notice period. You would be able to leave two days before
+  your planned move.
+
+  The landlord must receive the letter no later than
+  24 August 7412 for the one-month notice period to end
+  by 24 September 7412.
+
+  Under Article L-215, you only owe rent and charges during
+  the notice period, unless a new tenant occupies the flat
+  earlier with the landlord's agreement.
+
+
+4. FORBIDDEN CLAUSES
+
+| Lease clause (article) | What it says | Housing Code article that forbids it |
+|------------------------|--------------|--------------------------------------|
+| Article 4.1 | Requires rent to be paid exclusively by direct debit. | Article L-220(a) |
+| Article 4.2 | Imposes a penalty of 10% of the rent per week of late payment. | Article L-220(b) |
+| Article 7.3 | Requires the tenant to insure the home exclusively with VOGON INSURANCE, chosen by the landlord. | Article L-220(d) |
+| Article 7.5 | Completely forbids keeping pets, without allowing the exception for dangerous species. | Article L-220(c) |
+
+These four clauses are deemed unwritten and have no legal effect.
+The rest of the lease remains applicable.
+
+Article 6.1's three-month notice period is not automatically
+forbidden, but it cannot override your right to one month's
+notice under Article L-213.
